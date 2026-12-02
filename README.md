@@ -132,6 +132,7 @@ COLLABORATE
 
 | EVENT | ACHIEVEMENT |
 |--------|-------------|
+| 🏆 Hacktoberfest Vizag 2026 | Best Open Source Project |
 | 🏆 Google Solution Challenge 2025 | Top 105 Teams Globally |
 | 🐄 Project Kamadhenu | AI + Impact |
 | ⚕️ MedTech Hackathon | Project ArogyaDrishti |
