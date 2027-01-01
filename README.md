@@ -158,7 +158,6 @@ print(f"v = {v/1000:.2f} km/s,  one lap every {T/60:.0f} min")
 ```
 
 ```diff
-+ Orbital mechanics & gravity
 + Black holes, event horizons & gravitational lensing
 + Exoplanet transits: dips in starlight a camera can catch
 + Telescope imagery: where computer vision meets cosmology
